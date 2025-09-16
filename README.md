@@ -79,15 +79,6 @@ streamlit run dashboards/streamlit_app.py
 
 El dashboard estará disponible en `http://localhost:8501`
 
-### Ejecución de Análisis
-
-Para ejecutar el análisis estadístico y generar gráficos:
-```bash
-python src/analysis.py
-```
-
-Los resultados se guardarán en la carpeta `outputs/`.
-
 ## ⚙️ Funcionalidades
 
 ### Dashboard Interactivo
